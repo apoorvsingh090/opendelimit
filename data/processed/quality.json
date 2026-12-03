@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "state": "Goa",
+  "census_year": 2011,
+  "scope": "rural_village_graph_pending_urban_ward_geometry",
+  "legal_status": "draft",
+  "source_polygon_features": 402,
+  "excluded_ambiguous_2001_codes": 1,
+  "matched_polygon_features_before_validation": 333,
+  "uninhabited_or_non_census_polygon_features": 55,
+  "invalid_or_unusable_matched_geometries": 0,
+  "repaired_geometries": 0,
+  "graph_nodes": 333,
+  "graph_edges": 731,
+  "connected_component_sizes": [
+    319,
+    7,
+    3,
+    1,
+    1,
+    1,
+    1
+  ],
+  "isolated_nodes": [
+    "30585626688",
+    "30585626689",
+    "30586626875",
+    "30586626881"
+  ],
+  "village_coverage": {
+    "census_village_records": 334,
+    "matched_village_records": 333,
+    "record_match_rate": 0.9970059880239521,
+    "census_village_population": 551731,
+    "matched_population": 551731,
+    "unmatched_population": 0,
+    "village_population_match_rate": 1.0,
+    "state_population": 1458545,
+    "state_population_match_rate": 0.3782749246680768,
+    "state_population_without_graph_geometry": 906814
+  },
+  "district_population_check": [
+    {
+      "State": "30",
+      "District": "585",
+      "TOT_P_official": 818008,
+      "P_SC_official": 17606,
+      "P_ST_official": 56606,
+      "TOT_P_village": 324927,
+      "P_SC_village": 7843,
+      "P_ST_village": 27694,
+      "TOT_P_pca_subtotal": 702122,
+      "P_SC_pca_subtotal": 15389,
+      "P_ST_pca_subtotal": 58043,
+      "pca_subtotal_gap_to_control": 115886,
+      "population_without_village_geometry_expected": 493081
+    },
+    {
+      "State": "30",
+      "District": "586",
+      "TOT_P_official": 640537,
+      "P_SC_official": 7843,
+      "P_ST_official": 92669,
+      "TOT_P_village": 226804,
+      "P_SC_village": 1618,
+      "P_ST_village": 59945,
+      "TOT_P_pca_subtotal": 640537,
+      "P_SC_pca_subtotal": 7843,
+      "P_ST_pca_subtotal": 92669,
+      "pca_subtotal_gap_to_control": 0,
+      "population_without_village_geometry_expected": 413733
+    }
+  ],
+  "statewide_acceptance_passed": false,
+  "blockers": [
+    "OI-004: complete licensed urban ward geometry and Census key crosswalk missing",
+    "OI-014: official border depiction review required before public maps"
+  ]
+}

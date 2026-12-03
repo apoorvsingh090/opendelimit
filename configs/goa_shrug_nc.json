@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "state": "Goa",
+  "slug": "goa",
+  "state_code_2011": "30",
+  "bbox": [72.5, 14.8, 74.3, 15.8],
+  "census_year": 2011,
+  "crs_metric": "EPSG:32643",
+  "contiguity": "rook",
+  "research_use_only": true,
+  "licence": "CC-BY-NC-SA-4.0",
+  "commercial_use": false,
+  "redistribution": "Separate non-commercial research outputs only; never bundle with permissive release",
+  "provider": "Development Data Lab, SHRUG v2.2 Pakora",
+  "sources": {
+    "shrid_polygons": {
+      "table": "Shrid Polygons",
+      "sha256": "7cf151efe1445b59ef3927d3822be11bcf5d0d7212e7ee1df61e66dd80e7c5d5"
+    },
+    "pc_keys": {
+      "table": "Population Census keys",
+      "sha256": "e2d606c990d92ba8cedf207d2859162bcadde83a38917553bf23c83c1f5d660e"
+    },
+    "pca11": {
+      "table": "2011 Population Census Abstract",
+      "sha256": "53bd1e1017d3849a317763fb75c2b393e7ebe5f6ab3267b8765755c22a12a635"
+    }
+  },
+  "control_totals": {
+    "population": 1458545,
+    "sc_population": 25449,
+    "st_population": 149275,
+    "source": "Census 2011 district controls / DCHB and South Goa PCA"
+  }
+}

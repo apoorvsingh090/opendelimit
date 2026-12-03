@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "config_path": "C:\\Users\\Apoorv\\AppData\\Local\\Temp\\opencode\\od-fix\\configs\\goa_2011.json",
+  "config_sha256": "661a06e4a16ff312eb60a8c366af89ec490a02b52aec7fa7c350a0dcd5d860e4",
+  "python": "3.12.10",
+  "networkx": "3.4.2",
+  "pandas": "2.2.3",
+  "geopandas": "1.0.1",
+  "sources": [
+    {
+      "id": "villages_geojson",
+      "url": "https://raw.githubusercontent.com/datameet/indian_village_boundaries/master/ga/ga.geojson",
+      "path": "data\\raw\\goa_villages.geojson",
+      "sha256": "f8b2e11188d02c3a741e978b09e0a769e069d1d93cfc72ab0121df6228f95330",
+      "bytes": 1240170
+    },
+    {
+      "id": "villages_attributes",
+      "url": "https://raw.githubusercontent.com/datameet/indian_village_boundaries/master/ga/ga.csv",
+      "path": "data\\raw\\goa_village_attributes.csv",
+      "sha256": "9a6769b0452032d7b6e9aa7d8e1fb605d7c8c6af5f95e94edbf2660d405970ec",
+      "bytes": 27361
+    },
+    {
+      "id": "location_directory",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/42648/download/46323/PC11_TV_DIR.xlsx",
+      "path": "data\\raw\\PC11_TV_DIR.xlsx",
+      "sha256": "e5670123e836148cd4a869805333b519f45ce837d1145c8b5cece3a01dbf7dd0",
+      "bytes": 23318601
+    },
+    {
+      "id": "pca_north_goa",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/41261/download/44892/PCA_CDB-3001-F-Census.xlsx",
+      "path": "data\\raw\\PCA_CDB-3001-F-Census.xlsx",
+      "sha256": "cc98132719a3dbc7548b0a95387f8cec8a12ee1f1ecaad278de41babfb3985d1",
+      "bytes": 143053
+    },
+    {
+      "id": "pca_south_goa",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/6777/download/9854/DDW_PCA3002_2011_MDDS%20with%20UI.xlsx",
+      "path": "data\\raw\\PCA_3002_2011.xlsx",
+      "sha256": "88f9b65cac5c74242d275f3ae8d5f567e1ba22d0aa9f84e29e3e629bad9ca3d6",
+      "bytes": 157603
+    },
+    {
+      "id": "dchb_north_goa",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/369/download/1124/DH_2011_3001_PART_B_DCHB_NORTH_GOA.pdf",
+      "path": "data\\raw\\DCHB_NORTH_GOA_2011.pdf",
+      "sha256": "21fa45ca583906e076ac2788364835ac0b9bdc07f7fad45f78e869ad29f1d49d",
+      "bytes": 5244456
+    }
+  ],
+  "outputs": {
+    "adjacency.parquet": {
+      "sha256": "8f561ad564a0bb4f65504686540a1b437f7f89da8f6c99e90bd6ea888fe34611",
+      "bytes": 13583
+    },
+    "census_polygon_coverage.csv": {
+      "sha256": "88133f966835b7c2806bcb68eab9d501515bc70eae0259179fa6d5b4ef16d633",
+      "bytes": 9007
+    },
+    "district_population_check.csv": {
+      "sha256": "c42176bdb67212b1f26b8b4bed1f2f304ebefae55a90102e531323d3a182acac",
+      "bytes": 376
+    },
+    "geometry_audit.csv": {
+      "sha256": "284dd75c66231d3eac8a63d3d5e5e7751ee3b4317b7ae3f55f899d23c4c45b34",
+      "bytes": 8371
+    },
+    "graph.json": {
+      "sha256": "d3168fa4acb92166c0c519b2ba680914af3b38a1c43573d0fef2f463a9c71f44",
+      "bytes": 161568
+    },
+    "quality.json": {
+      "sha256": "bfbc0dfb4aff42869582334f27677ecba1d0c8634ba793b32c47508bf301e6d3",
+      "bytes": 2306
+    },
+    "units.parquet": {
+      "sha256": "7b7627841a9e1ae15dac3edbc5e9f02bbe0d4e48d5ef4bff8049bf033eb75480",
+      "bytes": 17594
+    },
+    "village_polygons.geojson": {
+      "sha256": "5af4df91fc88ff4356a7df5b7609d7c1f2756f2a2d2378c3919df2bd292eff3f",
+      "bytes": 1098582
+    }
+  }
+}

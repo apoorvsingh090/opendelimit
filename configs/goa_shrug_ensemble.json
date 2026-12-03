@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "scope": "Goa 2011 Census SHRUG non-commercial research ensemble; not a legal proposal",
+  "state": "Goa",
+  "state_code_2011": "30",
+  "census_year": 2011,
+  "crs_metric": "EPSG:32643",
+  "contiguity": "rook",
+  "research_use_only": true,
+  "licence": "CC-BY-NC-SA-4.0",
+  "commercial_use": false,
+  "seat_targets": {"ac": 60, "pc": 3},
+  "population_tolerance": 0.1,
+  "minimum_polsby_popper": 0.2,
+  "sensitive_attributes_used": false,
+  "topology_review": {
+    "status": "INCOMPLETE_NO_ADJACENCY_EXCEPTION_APPROVED",
+    "units": {
+      "11-30-585-05609-626635": {
+        "name": "Census 2011 village/town code 626635 (Chorao-area polygon)",
+        "population": 205,
+        "classification": "CANDIDATE_GEOGRAPHIC_ISLAND",
+        "nearest_geometry_distance_m": 160.171,
+        "decision": "No automatic ferry or adjacency edge; explicit island policy requires review"
+      },
+      "11-30-585-05613-626818": {
+        "name": "Census 2011 village/town code 626818 (Codvol-area polygon)",
+        "population": 5,
+        "classification": "UNRESOLVED_MAINLAND_TOPOLOGY_GAP",
+        "nearest_geometry_distance_m": 1175.714,
+        "decision": "No adjacency edge; five-person total also requires source verification"
+      },
+      "11-30-586-05615-626875": {
+        "name": "Census 2011 village/town code 626875",
+        "population": 195,
+        "classification": "UNRESOLVED_MAINLAND_TOPOLOGY_GAP",
+        "nearest_geometry_distance_m": 295.525,
+        "decision": "No adjacency edge; compare official boundary source"
+      }
+    }
+  },
+  "blockers": [
+    "Four whole town units exceed the maximum feasible AC population; supply reviewed 2011 ward population and geometry before splitting",
+    "Two isolated mainland units require topology review; no ferry edge or buffer is permitted by default"
+  ]
+}

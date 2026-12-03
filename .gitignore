@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+data/raw/
+research/
+*.egg-info/
+dist/
+build/
+
+# SHRUG non-commercial derived research outputs
+data/processed_shrug_nc/

@@ -1,0 +1,3 @@
+State,District,TOT_P_official,P_SC_official,P_ST_official,TOT_P_village,P_SC_village,P_ST_village,TOT_P_pca_subtotal,P_SC_pca_subtotal,P_ST_pca_subtotal,pca_subtotal_gap_to_control,population_without_village_geometry_expected
+30,585,818008,17606,56606,324927,7843,27694,702122,15389,58043,115886,493081
+30,586,640537,7843,92669,226804,1618,59945,640537,7843,92669,0,413733

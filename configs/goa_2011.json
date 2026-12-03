@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "state": "Goa",
+  "census_year": 2011,
+  "state_code_2011": "30",
+  "district_codes_2011": [
+    "585",
+    "586"
+  ],
+  "seat_targets": {
+    "pc": 3,
+    "ac": 60,
+    "pc_basis": "PRS Annexure Table 1",
+    "ac_basis": "derived_from_50_percent_rule_from_40_existing_seats_not_bill_table",
+    "ac_target_status": "derived_planning_target",
+    "current_pc_seats": 2,
+    "current_ac_seats": 40
+  },
+  "population_tolerance": 0.1,
+  "tolerance_basis": "OpenDelimit modelling assumption, not statutory",
+  "contiguity": "rook",
+  "compactness_metrics": [
+    "polsby_popper",
+    "reock",
+    "convex_hull_ratio"
+  ],
+  "min_polsby_popper": 0.2,
+  "crs_metric": "EPSG:32643",
+  "seed": 20261202,
+  "sources": {
+    "villages_geojson": {
+      "url": "https://raw.githubusercontent.com/datameet/indian_village_boundaries/master/ga/ga.geojson",
+      "sha256": "f8b2e11188d02c3a741e978b09e0a769e069d1d93cfc72ab0121df6228f95330"
+    },
+    "villages_attributes": {
+      "url": "https://raw.githubusercontent.com/datameet/indian_village_boundaries/master/ga/ga.csv",
+      "sha256": "9a6769b0452032d7b6e9aa7d8e1fb605d7c8c6af5f95e94edbf2660d405970ec"
+    },
+    "location_directory": {
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/42648/download/46323/PC11_TV_DIR.xlsx",
+      "sha256": "e5670123e836148cd4a869805333b519f45ce837d1145c8b5cece3a01dbf7dd0"
+    },
+    "pca_north_goa": {
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/41261/download/44892/PCA_CDB-3001-F-Census.xlsx",
+      "sha256": "cc98132719a3dbc7548b0a95387f8cec8a12ee1f1ecaad278de41babfb3985d1"
+    },
+    "pca_south_goa": {
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/6777/download/9854/DDW_PCA3002_2011_MDDS%20with%20UI.xlsx",
+      "sha256": "88f9b65cac5c74242d275f3ae8d5f567e1ba22d0aa9f84e29e3e629bad9ca3d6"
+    },
+    "dchb_north_goa": {
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/369/download/1124/DH_2011_3001_PART_B_DCHB_NORTH_GOA.pdf",
+      "sha256": "21fa45ca583906e076ac2788364835ac0b9bdc07f7fad45f78e869ad29f1d49d"
+    }
+  },
+  "scope": "rural_village_graph_pending_urban_ward_geometry",
+  "legal_status": "draft",
+  "blockers": [
+    "OI-004: complete licensed urban ward geometry and Census key crosswalk missing",
+    "OI-014: official border depiction review required before public maps"
+  ],
+  "district_control_totals": {
+    "585": {
+      "TOT_P": 818008,
+      "P_SC": 17606,
+      "P_ST": 56606,
+      "source": "DCHB North Goa 2011, Important Statistics (printed p.14) and District Primary (printed p.22)",
+      "reason": "CD-block PCA download omits municipal council population; control prevents understated denominator"
+    }
+  }
+}

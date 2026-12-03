@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "state": "Kerala",
+  "slug": "kerala",
+  "state_code_2011": "32",
+  "bbox": [
+    74.8,
+    8.1,
+    77.8,
+    12.0
+  ],
+  "census_year": 2011,
+  "crs_metric": "EPSG:32643",
+  "contiguity": "rook",
+  "research_use_only": true,
+  "licence": "CC-BY-NC-SA-4.0",
+  "commercial_use": false,
+  "redistribution": "Isolated non-commercial research outputs only",
+  "provider": "Development Data Lab, SHRUG v2.2 Pakora",
+  "sources": {
+    "shrid_polygons": {
+      "table": "Shrid Polygons",
+      "sha256": "7cf151efe1445b59ef3927d3822be11bcf5d0d7212e7ee1df61e66dd80e7c5d5"
+    },
+    "pc_keys": {
+      "table": "Population Census keys",
+      "sha256": "e2d606c990d92ba8cedf207d2859162bcadde83a38917553bf23c83c1f5d660e"
+    },
+    "pca11": {
+      "table": "2011 Population Census Abstract",
+      "sha256": "53bd1e1017d3849a317763fb75c2b393e7ebe5f6ab3267b8765755c22a12a635"
+    }
+  },
+  "control_totals": null,
+  "control_totals_status": "NOT_SUPPLIED_FIND_OFFICIAL_2011_STATE_CONTROLS",
+  "seat_targets": {
+    "ac": null,
+    "pc": 30
+  },
+  "target_basis": "PRS Issues for Consideration Annexure Table 1; odd totals rounded up per table note",
+  "ensemble_status": "BLOCKED_NO_PROPOSED_AC_TARGET",
+  "sensitive_depiction": false,
+  "note": ""
+}

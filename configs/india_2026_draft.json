@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "instrument_status": "draft_lok_sabha_passed_not_verified_enacted",
+  "research_date": "2026-12-02",
+  "census_year": 2011,
+  "seat_targets": {
+    "pc": {
+      "Andhra Pradesh": {
+        "current_pc_seats": 25,
+        "proposed_pc_seats": 38,
+        "target_basis": "PRS Issues for Consideration Annexure Table 1; odd totals rounded up per table note"
+      },
+      "Arunachal Pradesh": {
+        "current_pc_seats": 2,
+        "proposed_pc_seats": 3,
+        "target_basis": "PRS Issues for Consideration Annexure Table 1; odd totals rounded up per table note"
+      },
+      "Assam": {
+        "current_pc_seats": 14,
+        "proposed_pc_seats": 21,
+        "target_basis": "PRS Issues for Consideration Annexure Table 1; odd totals rounded up per table note"
+      },
+      "Bihar": {
+        "current_pc_seats": 40,
+        "proposed_pc_seats": 60,
+        "target_basis": "PRS Issues for Consideration Annexure Table 1; odd totals rounded up per table note"
+      },
+      "Chhattisgarh": {
+        "current_pc_seats": 11,
+        "proposed_pc_seats": 17,
+        "target_basis": "PRS Issues for Consideration Annexure Table 1; odd totals rounded up per table note"
+      },
+      "Goa": {
+        "current_pc_seats": 2,
+        "proposed_pc_seats": 3,
+        "target_basis": "PRS Issues for Consideration Annexure Table 1; odd totals rounded up per table note"
+      },
+      "Gujarat": {
+        "current_pc_seats": 26,
+        "proposed_pc_seats": 39,
+        "target_basis": "PRS Issues for Consideration Annexure Table 1; odd totals rounded up per table note"
+      },
+      "Haryana": {
+        "current_pc_seats": 10,
+        "proposed_pc_seats": 15,
+        "target_basis": "PRS Issues for Consideration Annexure Table 1; odd totals rounded up per table note"
+      },
+      "Himachal Pradesh": {
+        "current_pc_seats": 4,
+        "proposed_pc_seats": 6,
+        "target_basis": "PRS Issues for Consideration Annexure Table 1; odd totals rounded up per table note"
+      },
+      "Jharkhand": {
+        "current_pc_seats": 14,
+        "proposed_pc_seats": 21,
+        "target_basis": "PRS Issues for Consideration Annexure Table 1; odd totals rounded up per table note"
+      },
+      "Karnataka": {
+        "current_pc_seats": 28,
+        "proposed_pc_seats": 42,
+        "target_basis": "PRS Issues for Consideration Annexure Table 1; odd totals rounded up per table note"
+      },
+      "Kerala": {
+        "current_pc_seats": 20,
+        "proposed_pc_seats": 30,
+        "target_basis": "PRS Issues for Consideration Annexure Table 1; odd totals rounded up per table note"
+      },
+      "Madhya Pradesh": {
+        "current_pc_seats": 29,
+        "proposed_pc_seats": 44,
+        "target_basis": "PRS Issues for Consideration Annexure Table 1; odd totals rounded up per table note"
+      },
+      "Maharashtra": {
+        "current_pc_seats": 48,
+        "proposed_pc_seats": 72,
+        "target_basis": "PRS Issues for Consideration Annexure Table 1; odd totals rounded up per table note"
+      },
+      "Manipur": {
+        "current_pc_seats": 2,
+        "proposed_pc_seats": 3,
+        "target_basis": "PRS Issues for Consideration Annexure Table 1; odd totals rounded up per table note"
+      },
+      "Meghalaya": {
+        "current_pc_seats": 2,
+        "proposed_pc_seats": 3,
+        "target_basis": "PRS Issues for Consideration Annexure Table 1; odd totals rounded up per table note"
+      },
+      "Mizoram": {
+        "current_pc_seats": 1,
+        "proposed_pc_seats": 2,
+        "target_basis": "PRS Issues for Consideration Annexure Table 1; odd totals rounded up per table note"
+      },
+      "Nagaland": {
+        "current_pc_seats": 1,
+        "proposed_pc_seats": 2,
+        "target_basis": "PRS Issues for Consideration Annexure Table 1; odd totals rounded up per table note"
+      },
+      "Odisha": {
+        "current_pc_seats": 21,
+        "proposed_pc_seats": 32,
+        "target_basis": "PRS Issues for Consideration Annexure Table 1; odd totals rounded up per table note"
+      },
+      "Punjab": {
+        "current_pc_seats": 13,
+        "proposed_pc_seats": 20,
+        "target_basis": "PRS Issues for Consideration Annexure Table 1; odd totals rounded up per table note"
+      },
+      "Rajasthan": {
+        "current_pc_seats": 25,
+        "proposed_pc_seats": 38,
+        "target_basis": "PRS Issues for Consideration Annexure Table 1; odd totals rounded up per table note"
+      },
+      "Sikkim": {
+        "current_pc_seats": 1,
+        "proposed_pc_seats": 2,
+        "target_basis": "PRS Issues for Consideration Annexure Table 1; odd totals rounded up per table note"
+      },
+      "Tamil Nadu": {
+        "current_pc_seats": 39,
+        "proposed_pc_seats": 59,
+        "target_basis": "PRS Issues for Consideration Annexure Table 1; odd totals rounded up per table note"
+      },
+      "Telangana": {
+        "current_pc_seats": 17,
+        "proposed_pc_seats": 26,
+        "target_basis": "PRS Issues for Consideration Annexure Table 1; odd totals rounded up per table note"
+      },
+      "Tripura": {
+        "current_pc_seats": 2,
+        "proposed_pc_seats": 3,
+        "target_basis": "PRS Issues for Consideration Annexure Table 1; odd totals rounded up per table note"
+      },
+      "Uttar Pradesh": {
+        "current_pc_seats": 80,
+        "proposed_pc_seats": 120,
+        "target_basis": "PRS Issues for Consideration Annexure Table 1; odd totals rounded up per table note"
+      },
+      "Uttarakhand": {
+        "current_pc_seats": 5,
+        "proposed_pc_seats": 8,
+        "target_basis": "PRS Issues for Consideration Annexure Table 1; odd totals rounded up per table note"
+      },
+      "West Bengal": {
+        "current_pc_seats": 42,
+        "proposed_pc_seats": 63,
+        "target_basis": "PRS Issues for Consideration Annexure Table 1; odd totals rounded up per table note"
+      },
+      "Andaman & Nicobar Islands": {
+        "current_pc_seats": 1,
+        "proposed_pc_seats": 2,
+        "target_basis": "PRS Issues for Consideration Annexure Table 1; odd totals rounded up per table note"
+      },
+      "Chandigarh": {
+        "current_pc_seats": 1,
+        "proposed_pc_seats": 2,
+        "target_basis": "PRS Issues for Consideration Annexure Table 1; odd totals rounded up per table note"
+      },
+      "Dadra & Nagar Haveli and Daman & Diu": {
+        "current_pc_seats": 2,
+        "proposed_pc_seats": 3,
+        "target_basis": "PRS Issues for Consideration Annexure Table 1; odd totals rounded up per table note"
+      },
+      "Jammu & Kashmir": {
+        "current_pc_seats": 5,
+        "proposed_pc_seats": 8,
+        "target_basis": "PRS Issues for Consideration Annexure Table 1; odd totals rounded up per table note"
+      },
+      "Ladakh": {
+        "current_pc_seats": 1,
+        "proposed_pc_seats": 2,
+        "target_basis": "PRS Issues for Consideration Annexure Table 1; odd totals rounded up per table note"
+      },
+      "Lakshadweep": {
+        "current_pc_seats": 1,
+        "proposed_pc_seats": 2,
+        "target_basis": "PRS Issues for Consideration Annexure Table 1; odd totals rounded up per table note"
+      },
+      "NCT of Delhi": {
+        "current_pc_seats": 7,
+        "proposed_pc_seats": 11,
+        "target_basis": "PRS Issues for Consideration Annexure Table 1; odd totals rounded up per table note"
+      },
+      "Puducherry": {
+        "current_pc_seats": 1,
+        "proposed_pc_seats": 2,
+        "target_basis": "PRS Issues for Consideration Annexure Table 1; odd totals rounded up per table note"
+      }
+    }
+  },
+  "rules": {
+    "population_tolerance": 0.1,
+    "tolerance_basis": "OpenDelimit modelling assumption, not statutory",
+    "contiguity": "rook",
+    "min_polsby_popper": 0.2,
+    "compactness_metrics": [
+      "polsby_popper",
+      "reock",
+      "convex_hull_ratio"
+    ],
+    "prefer_whole_admin_units": true,
+    "women_rotation": "post_hoc_out_of_mvp"
+  },
+  "notes": [
+    "Do not derive targets arithmetically.",
+    "Full proposed Assembly seat schedule not found in reviewed bill texts.",
+    "No state may run when proposed AC total is not an exact multiple of proposed PC total."
+  ]
+}
