@@ -77,9 +77,7 @@ def test_build_national_skips_sensitive_states_by_default(tmp_path: Path) -> Non
         "sensitive_depiction": True,
     }
     (config_dir / "01.json").write_text(json.dumps(config))
-    report = build_national(
-        accept_nc_sa=True, config_dir=config_dir, save_report=False
-    )
+    report = build_national(accept_nc_sa=True, config_dir=config_dir, save_report=False)
     assert report["states_built"] == 0
     assert report["skipped"][0]["state"] == "Jammu & Kashmir"
     assert "Sensitive depiction" in report["skipped"][0]["reason"]
