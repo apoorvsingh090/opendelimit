@@ -318,7 +318,6 @@ def group_pcs(
     validate_assignment(graph, ac_assignment, config)
     ac_total = int(config["seat_targets"]["ac"])
     pc_total = int(config["seat_targets"]["pc"])
-    width = ac_total // pc_total
     tolerance = float(config["population_tolerance"])
     ideal_pc = sum(int(graph.nodes[n]["population"]) for n in graph) / pc_total
     ac_population = {
@@ -338,16 +337,18 @@ def group_pcs(
     groups: dict[int, set[int]] = {}
     visited = 0
 
-    def connected_groups(remaining: set[int]) -> Iterable[set[int]]:
+    def connected_groups(remaining: set[int], allowed_sizes: set[int]) -> Iterable[set[int]]:
         anchor = min(remaining)
+        max_size = max(allowed_sizes)
 
         def extend(group: set[int], frontier: set[int]) -> Iterable[set[int]]:
             nonlocal visited
             visited += 1
             if visited > 200_000:
                 raise SeedError("PC connected-partition search exceeded deterministic cap")
-            if len(group) == width:
+            if len(group) in allowed_sizes:
                 yield set(group)
+            if len(group) >= max_size:
                 return
             for node in sorted(frontier):
                 updated = group | {node}
@@ -359,7 +360,15 @@ def group_pcs(
     def partition(remaining: set[int], pc: int) -> bool:
         if pc == pc_total:
             return not remaining
-        for group in connected_groups(remaining):
+        # Uneven division: with r ACs left for g PCs, allowed group sizes are
+        # floor(r/g) and ceil(r/g). (Previously width = ac//pc assumed exact
+        # divisibility, so ac%pc != 0 could never partition.)
+        groups_left = pc_total - pc
+        base, extra = divmod(len(remaining), groups_left)
+        allowed = {base} | ({base + 1} if extra else set())
+        if base == 0:
+            allowed = {1}
+        for group in connected_groups(remaining, allowed):
             population = sum(ac_population[n] for n in group)
             if abs(population / ideal_pc - 1) > tolerance + 1e-12:
                 continue
