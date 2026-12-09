@@ -98,18 +98,18 @@ def test_pc_grouping_enforces_nesting_and_population() -> None:
     assert all(list(ac_to_pc.values()).count(pc) == 3 for pc in range(2))
 
 
-def test_pc_grouping_supports_uneven_ac_pc_division() -> None:
-    # 10 ACs into 3 PCs cannot use equal group sizes (4+3+3). Regression:
-    # width = ac // pc assumed exact divisibility, so this always raised
-    # "No connected equal-size PC partition" even for feasible inputs.
+def test_pc_grouping_rejects_nonmultiple_seat_targets() -> None:
+    # Regression: 10 ACs into 3 PCs used to fail deep in the partition
+    # search with a misleading "no connected partition" SeedError. The
+    # INTEGRAL_MULTIPLE rule (validate_nested_plan) requires uniform
+    # ACs-per-PC, so group_pcs now fails fast naming the real cause.
+    from opendelimit.ensemble.core import SeedError
+
     graph = grid(5, 2)
     cfg = config(ac=10, pc=3)
-    cfg["population_tolerance"] = 0.25  # PC ideal 333: 400 dev 20%, 300 dev 10%
     assignment = {node: i for i, node in enumerate(sorted(graph))}
-    ac_to_pc = group_pcs(assignment, graph, cfg)
-    assert set(ac_to_pc) == set(range(10))
-    sizes = sorted(list(ac_to_pc.values()).count(pc) for pc in range(3))
-    assert sizes == [3, 3, 4]
+    with pytest.raises(SeedError, match="integral multiple"):
+        group_pcs(assignment, graph, cfg)
 
 
 def test_recom_yields_valid_accepted_states() -> None:

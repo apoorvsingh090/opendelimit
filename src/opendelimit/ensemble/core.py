@@ -318,6 +318,16 @@ def group_pcs(
     validate_assignment(graph, ac_assignment, config)
     ac_total = int(config["seat_targets"]["ac"])
     pc_total = int(config["seat_targets"]["pc"])
+    # Fail fast with the real reason: validate_nested_plan enforces the
+    # INTEGRAL_MULTIPLE rule (uniform ACs per PC), so a non-divisible
+    # config can never validate — searching for a partition first would
+    # only surface the misleading "no connected partition found".
+    if ac_total % pc_total:
+        raise SeedError(
+            f"seat_targets ac={ac_total} must be an integral multiple of "
+            f"pc={pc_total} (INTEGRAL_MULTIPLE rule); remainder {ac_total % pc_total}"
+        )
+    width = ac_total // pc_total
     tolerance = float(config["population_tolerance"])
     ideal_pc = sum(int(graph.nodes[n]["population"]) for n in graph) / pc_total
     ac_population = {
@@ -337,18 +347,16 @@ def group_pcs(
     groups: dict[int, set[int]] = {}
     visited = 0
 
-    def connected_groups(remaining: set[int], allowed_sizes: set[int]) -> Iterable[set[int]]:
+    def connected_groups(remaining: set[int]) -> Iterable[set[int]]:
         anchor = min(remaining)
-        max_size = max(allowed_sizes)
 
         def extend(group: set[int], frontier: set[int]) -> Iterable[set[int]]:
             nonlocal visited
             visited += 1
             if visited > 200_000:
                 raise SeedError("PC connected-partition search exceeded deterministic cap")
-            if len(group) in allowed_sizes:
+            if len(group) == width:
                 yield set(group)
-            if len(group) >= max_size:
                 return
             for node in sorted(frontier):
                 updated = group | {node}
@@ -360,15 +368,7 @@ def group_pcs(
     def partition(remaining: set[int], pc: int) -> bool:
         if pc == pc_total:
             return not remaining
-        # Uneven division: with r ACs left for g PCs, allowed group sizes are
-        # floor(r/g) and ceil(r/g). (Previously width = ac//pc assumed exact
-        # divisibility, so ac%pc != 0 could never partition.)
-        groups_left = pc_total - pc
-        base, extra = divmod(len(remaining), groups_left)
-        allowed = {base} | ({base + 1} if extra else set())
-        if base == 0:
-            allowed = {1}
-        for group in connected_groups(remaining, allowed):
+        for group in connected_groups(remaining):
             population = sum(ac_population[n] for n in group)
             if abs(population / ideal_pc - 1) > tolerance + 1e-12:
                 continue
